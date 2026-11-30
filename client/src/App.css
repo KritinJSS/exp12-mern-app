@@ -1,0 +1,12 @@
+.app { max-width: 700px; margin: 0 auto; padding: 30px 20px; font-family: Arial, sans-serif; color: #e0e0e0; }
+h1 { text-align: center; }
+.form { display: flex; flex-direction: column; gap: 10px; background: #1f1f1f; padding: 20px; border-radius: 8px; }
+input, textarea { padding: 10px; background: #2a2a2a; color: #fff; border: 1px solid #444; border-radius: 5px; font-family: inherit; }
+.actions { display: flex; gap: 8px; }
+.btn { padding: 8px 14px; border: none; border-radius: 5px; cursor: pointer; background: #444; color: #fff; }
+.btn.primary { background: #4da3ff; color: #000; font-weight: bold; }
+.btn.danger { background: #e5534b; }
+.notes { margin-top: 25px; display: grid; gap: 15px; }
+.note { background: #1f1f1f; padding: 15px; border-radius: 8px; border-left: 4px solid #4da3ff; }
+.note h3 { margin: 0 0 8px; }
+.empty { text-align: center; color: #888; }
